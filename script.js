@@ -28,3 +28,17 @@ function showR15(){
     `;
 
 }
+
+
+function showNadine(){
+  
+    motorName.innerHTML = "Nadine Abgail";
+   
+    motorInfo.innerHTML =
+    `
+    Wajah: Cantik <br>
+    Kepribadian: baik <br>
+    Status: belum kenal
+    `;
+    
+}
